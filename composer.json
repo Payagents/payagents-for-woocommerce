@@ -1,0 +1,15 @@
+{
+  "name": "payagents/payagents-for-woocommerce",
+  "description": "PayAgents HTTP 402 (x402 + L402) agent-ready storefront plugin for WooCommerce",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=7.4"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.6"
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}

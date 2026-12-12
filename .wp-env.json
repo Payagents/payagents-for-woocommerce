@@ -1,0 +1,10 @@
+{
+  "core": "WordPress/WordPress#6.7",
+  "plugins": [
+    "https://downloads.wordpress.org/plugin/woocommerce.latest-stable.zip",
+    "."
+  ],
+  "config": {
+    "WP_DEBUG": true
+  }
+}
