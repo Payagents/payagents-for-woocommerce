@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       PayAgents for WooCommerce
- * Plugin URI:        https://payagents.io/woocommerce
+ * Plugin URI:        https://github.com/Payagents/payagents-for-woocommerce
  * Description:       Let AI assistants find your products accurately, and let AI agents buy them, paid in Bitcoin (Lightning) or USDC via HTTP 402.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            PayAgents
@@ -11,15 +11,16 @@
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       payagents-for-woocommerce
+ * Requires Plugins:  woocommerce
  * WC requires at least: 8.0
- * WC tested up to:   11.2
+ * WC tested up to:   11.3
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'PAYAGENTS_WC_VERSION', '1.0.0' );
+define( 'PAYAGENTS_WC_VERSION', '1.0.1' );
 define( 'PAYAGENTS_WC_PLUGIN_FILE', __FILE__ );
 define( 'PAYAGENTS_WC_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PAYAGENTS_WC_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
